@@ -16,3 +16,5 @@ BACKEND_URL=http://localhost:3000
 
 # Backend port
 PORT=3000
+
+PROFILE_VIEW_COOLDOWN_HOURS=24
